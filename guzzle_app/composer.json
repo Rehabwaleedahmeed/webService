@@ -1,0 +1,8 @@
+{
+    "name": "web-service-lab1/guzzle-app",
+    "description": "Product catalog using GuzzleHttp",
+    "require": {
+        "php": ">=8.2",
+        "guzzlehttp/guzzle": "^7.0"
+    }
+}
